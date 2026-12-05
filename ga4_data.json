@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-04",
+  "generated_at": "2026-12-05",
   "source": "ga4-api",
   "range": {
-    "since": "2026-09-06",
-    "until": "2026-12-04"
+    "since": "2026-09-07",
+    "until": "2026-12-05"
   },
   "ab_test": {
     "hostname": "impact-me.real-me.co.kr",
@@ -204,6 +204,11 @@
       "value": 91
     },
     {
+      "date": "2026-12-04",
+      "path": "/",
+      "value": 90
+    },
+    {
       "date": "2026-11-23",
       "path": "/",
       "value": 89
@@ -334,11 +339,6 @@
       "value": 61
     },
     {
-      "date": "2026-12-04",
-      "path": "/",
-      "value": 61
-    },
-    {
       "date": "2026-11-24",
       "path": "/",
       "value": 58
@@ -392,11 +392,6 @@
       "date": "2026-11-25",
       "path": "/",
       "value": 51
-    },
-    {
-      "date": "2026-09-06",
-      "path": "/",
-      "value": 50
     },
     {
       "date": "2026-11-28",
@@ -469,6 +464,11 @@
       "value": 27
     },
     {
+      "date": "2026-12-05",
+      "path": "/",
+      "value": 15
+    },
+    {
       "date": "2026-11-05",
       "path": "/style",
       "value": 12
@@ -539,6 +539,14 @@
       "landing_page": "https://impact-me.real-me.co.kr/",
       "sessions": 706,
       "users": 699
+    },
+    {
+      "date": "2026-12-04",
+      "host": "impact-me.real-me.co.kr",
+      "path": "/",
+      "landing_page": "https://impact-me.real-me.co.kr/",
+      "sessions": 703,
+      "users": 695
     },
     {
       "date": "2026-10-18",
@@ -837,14 +845,6 @@
       "users": 443
     },
     {
-      "date": "2026-12-04",
-      "host": "impact-me.real-me.co.kr",
-      "path": "/",
-      "landing_page": "https://impact-me.real-me.co.kr/",
-      "sessions": 444,
-      "users": 439
-    },
-    {
       "date": "2026-10-14",
       "host": "impact-me.real-me.co.kr",
       "path": "/",
@@ -947,14 +947,6 @@
       "landing_page": "https://impact-me.real-me.co.kr/",
       "sessions": 335,
       "users": 331
-    },
-    {
-      "date": "2026-09-06",
-      "host": "impact-me.real-me.co.kr",
-      "path": "/",
-      "landing_page": "https://impact-me.real-me.co.kr/",
-      "sessions": 331,
-      "users": 322
     },
     {
       "date": "2026-10-21",
@@ -1197,12 +1189,12 @@
       "users": 165
     },
     {
-      "date": "2026-09-06",
-      "host": "find-me.real-me.co.kr",
-      "path": "/story/",
-      "landing_page": "https://find-me.real-me.co.kr/story/",
-      "sessions": 54,
-      "users": 53
+      "date": "2026-12-05",
+      "host": "impact-me.real-me.co.kr",
+      "path": "/",
+      "landing_page": "https://impact-me.real-me.co.kr/",
+      "sessions": 119,
+      "users": 119
     },
     {
       "date": "2026-11-16",
@@ -1501,6 +1493,14 @@
       "users": 15
     },
     {
+      "date": "2026-12-04",
+      "host": "find-me.real-me.co.kr",
+      "path": "/",
+      "landing_page": "https://find-me.real-me.co.kr/",
+      "sessions": 15,
+      "users": 15
+    },
+    {
       "date": "2026-10-31",
       "host": "find-me.real-me.co.kr",
       "path": "/",
@@ -1693,14 +1693,6 @@
       "users": 9
     },
     {
-      "date": "2026-12-04",
-      "host": "find-me.real-me.co.kr",
-      "path": "/",
-      "landing_page": "https://find-me.real-me.co.kr/",
-      "sessions": 9,
-      "users": 9
-    },
-    {
       "date": "2026-09-10",
       "host": "find-me.real-me.co.kr",
       "path": "/",
@@ -1854,14 +1846,6 @@
     },
     {
       "date": "2026-10-15",
-      "host": "find-me.real-me.co.kr",
-      "path": "/",
-      "landing_page": "https://find-me.real-me.co.kr/",
-      "sessions": 6,
-      "users": 6
-    },
-    {
-      "date": "2026-09-06",
       "host": "find-me.real-me.co.kr",
       "path": "/",
       "landing_page": "https://find-me.real-me.co.kr/",
@@ -2115,14 +2099,6 @@
       "landing_page": "https://find-me.real-me.co.kr/",
       "sessions": 4,
       "users": 4
-    },
-    {
-      "date": "2026-09-06",
-      "host": "change-me.real-me.co.kr",
-      "path": "/",
-      "landing_page": "https://change-me.real-me.co.kr/",
-      "sessions": 3,
-      "users": 3
     },
     {
       "date": "2026-09-07",
@@ -2382,6 +2358,14 @@
     },
     {
       "date": "2026-11-17",
+      "host": "realmeschedule.lovable.app",
+      "path": "/booking/step-3-styling",
+      "landing_page": "https://realmeschedule.lovable.app/booking/step-3-styling",
+      "sessions": 3,
+      "users": 3
+    },
+    {
+      "date": "2026-12-04",
       "host": "realmeschedule.lovable.app",
       "path": "/booking/step-3-styling",
       "landing_page": "https://realmeschedule.lovable.app/booking/step-3-styling",
@@ -2869,10 +2853,10 @@
       "users": 2
     },
     {
-      "date": "2026-12-04",
-      "host": "realmeschedule.lovable.app",
-      "path": "/booking/step-3-styling",
-      "landing_page": "https://realmeschedule.lovable.app/booking/step-3-styling",
+      "date": "2026-12-05",
+      "host": "find-me.real-me.co.kr",
+      "path": "/",
+      "landing_page": "https://find-me.real-me.co.kr/",
       "sessions": 2,
       "users": 2
     },
@@ -4463,13 +4447,6 @@
   ],
   "channel_rows": [
     {
-      "date": "2026-09-06",
-      "host": "find-me.real-me.co.kr",
-      "channel": "Cross-network",
-      "sessions": 1184,
-      "users": 1138
-    },
-    {
       "date": "2026-11-08",
       "host": "impact-me.real-me.co.kr",
       "channel": "Paid Social",
@@ -4524,6 +4501,13 @@
       "channel": "Paid Social",
       "sessions": 706,
       "users": 674
+    },
+    {
+      "date": "2026-12-04",
+      "host": "impact-me.real-me.co.kr",
+      "channel": "Paid Social",
+      "sessions": 705,
+      "users": 679
     },
     {
       "date": "2026-10-27",
@@ -4785,13 +4769,6 @@
       "users": 431
     },
     {
-      "date": "2026-12-04",
-      "host": "impact-me.real-me.co.kr",
-      "channel": "Paid Social",
-      "sessions": 447,
-      "users": 432
-    },
-    {
       "date": "2026-10-14",
       "host": "impact-me.real-me.co.kr",
       "channel": "Paid Social",
@@ -4944,13 +4921,6 @@
       "channel": "Paid Social",
       "sessions": 278,
       "users": 268
-    },
-    {
-      "date": "2026-09-06",
-      "host": "impact-me.real-me.co.kr",
-      "channel": "Paid Social",
-      "sessions": 274,
-      "users": 232
     },
     {
       "date": "2026-09-17",
@@ -5119,6 +5089,13 @@
       "channel": "Cross-network",
       "sessions": 124,
       "users": 109
+    },
+    {
+      "date": "2026-12-05",
+      "host": "impact-me.real-me.co.kr",
+      "channel": "Paid Social",
+      "sessions": 116,
+      "users": 116
     },
     {
       "date": "2026-11-01",
@@ -5296,6 +5273,13 @@
       "users": 49
     },
     {
+      "date": "2026-12-04",
+      "host": "artin1ife.pro.typeform.com",
+      "channel": "Paid Social",
+      "sessions": 66,
+      "users": 65
+    },
+    {
       "date": "2026-11-29",
       "host": "artin1ife.pro.typeform.com",
       "channel": "Paid Social",
@@ -5373,13 +5357,6 @@
       "users": 56
     },
     {
-      "date": "2026-09-06",
-      "host": "find-me.real-me.co.kr",
-      "channel": "Paid Social",
-      "sessions": 56,
-      "users": 51
-    },
-    {
       "date": "2026-10-19",
       "host": "artin1ife.pro.typeform.com",
       "channel": "Paid Social",
@@ -5427,13 +5404,6 @@
       "channel": "Paid Social",
       "sessions": 53,
       "users": 52
-    },
-    {
-      "date": "2026-09-06",
-      "host": "impact-me.real-me.co.kr",
-      "channel": "Paid Search",
-      "sessions": 52,
-      "users": 51
     },
     {
       "date": "2026-10-22",
@@ -5653,13 +5623,6 @@
       "users": 34
     },
     {
-      "date": "2026-12-04",
-      "host": "artin1ife.pro.typeform.com",
-      "channel": "Paid Social",
-      "sessions": 43,
-      "users": 42
-    },
-    {
       "date": "2026-11-06",
       "host": "realmeschedule.lovable.app",
       "channel": "Direct",
@@ -6283,6 +6246,13 @@
       "users": 25
     },
     {
+      "date": "2026-12-04",
+      "host": "realmeschedule.lovable.app",
+      "channel": "Direct",
+      "sessions": 25,
+      "users": 17
+    },
+    {
       "date": "2026-09-12",
       "host": "realmeschedule.lovable.app",
       "channel": "Direct",
@@ -6486,6 +6456,13 @@
       "users": 21
     },
     {
+      "date": "2026-12-04",
+      "host": "impact-me.real-me.co.kr",
+      "channel": "Unassigned",
+      "sessions": 21,
+      "users": 20
+    },
+    {
       "date": "2026-09-07",
       "host": "artin1ife.pro.typeform.com",
       "channel": "Paid Social",
@@ -6519,6 +6496,13 @@
       "channel": "Paid Other",
       "sessions": 20,
       "users": 20
+    },
+    {
+      "date": "2026-12-04",
+      "host": "artin1ife.pro.typeform.com",
+      "channel": "Paid Other",
+      "sessions": 20,
+      "users": 16
     },
     {
       "date": "2026-09-10",
@@ -6598,13 +6582,6 @@
       "users": 18
     },
     {
-      "date": "2026-12-04",
-      "host": "realmeschedule.lovable.app",
-      "channel": "Direct",
-      "sessions": 18,
-      "users": 13
-    },
-    {
       "date": "2026-09-16",
       "host": "realmeschedule.lovable.app",
       "channel": "Direct",
@@ -6659,13 +6636,6 @@
       "channel": "Organic Social",
       "sessions": 17,
       "users": 15
-    },
-    {
-      "date": "2026-09-06",
-      "host": "artin1ife.pro.typeform.com",
-      "channel": "Paid Social",
-      "sessions": 16,
-      "users": 16
     },
     {
       "date": "2026-09-11",
@@ -6864,6 +6834,13 @@
       "users": 12
     },
     {
+      "date": "2026-12-05",
+      "host": "artin1ife.pro.typeform.com",
+      "channel": "Paid Social",
+      "sessions": 13,
+      "users": 13
+    },
+    {
       "date": "2026-09-13",
       "host": "realmeschedule.lovable.app",
       "channel": "Direct",
@@ -6906,13 +6883,6 @@
       "users": 12
     },
     {
-      "date": "2026-12-04",
-      "host": "impact-me.real-me.co.kr",
-      "channel": "Unassigned",
-      "sessions": 12,
-      "users": 11
-    },
-    {
       "date": "2026-09-25",
       "host": "realmeschedule.lovable.app",
       "channel": "Direct",
@@ -6976,20 +6946,6 @@
       "users": 11
     },
     {
-      "date": "2026-12-04",
-      "host": "artin1ife.pro.typeform.com",
-      "channel": "Paid Other",
-      "sessions": 11,
-      "users": 10
-    },
-    {
-      "date": "2026-09-06",
-      "host": "realmeschedule.lovable.app",
-      "channel": "Direct",
-      "sessions": 10,
-      "users": 9
-    },
-    {
       "date": "2026-09-09",
       "host": "realmeschedule.lovable.app",
       "channel": "Direct",
@@ -7403,11 +7359,11 @@
       "users": 7
     },
     {
-      "date": "2026-09-06",
+      "date": "2026-12-04",
       "host": "find-me.real-me.co.kr",
-      "channel": "Unassigned",
-      "sessions": 7,
-      "users": 7
+      "channel": "Organic Social",
+      "sessions": 8,
+      "users": 8
     },
     {
       "date": "2026-09-07",
@@ -7669,10 +7625,10 @@
       "users": 7
     },
     {
-      "date": "2026-09-06",
-      "host": "artin1ife.pro.typeform.com",
-      "channel": "Paid Search",
-      "sessions": 6,
+      "date": "2026-12-04",
+      "host": "impact-me.real-me.co.kr",
+      "channel": "Organic Social",
+      "sessions": 7,
       "users": 6
     },
     {
@@ -7951,16 +7907,16 @@
     {
       "date": "2026-12-04",
       "host": "find-me.real-me.co.kr",
-      "channel": "Organic Social",
+      "channel": "Direct",
       "sessions": 6,
       "users": 6
     },
     {
       "date": "2026-12-04",
-      "host": "impact-me.real-me.co.kr",
-      "channel": "Organic Social",
+      "host": "realmeschedule.lovable.app",
+      "channel": "Unassigned",
       "sessions": 6,
-      "users": 5
+      "users": 6
     },
     {
       "date": "2026-09-07",
@@ -8439,13 +8395,6 @@
       "users": 3
     },
     {
-      "date": "2026-09-06",
-      "host": "impact-me.real-me.co.kr",
-      "channel": "Direct",
-      "sessions": 4,
-      "users": 4
-    },
-    {
       "date": "2026-09-07",
       "host": "find-me.real-me.co.kr",
       "channel": "Organic Search",
@@ -9139,20 +9088,6 @@
       "users": 4
     },
     {
-      "date": "2026-09-06",
-      "host": "change-me.real-me.co.kr",
-      "channel": "Direct",
-      "sessions": 3,
-      "users": 3
-    },
-    {
-      "date": "2026-09-06",
-      "host": "impact-me.real-me.co.kr",
-      "channel": "Unassigned",
-      "sessions": 3,
-      "users": 3
-    },
-    {
       "date": "2026-09-07",
       "host": "change-me.real-me.co.kr",
       "channel": "Direct",
@@ -10141,31 +10076,24 @@
     },
     {
       "date": "2026-12-04",
-      "host": "find-me.real-me.co.kr",
-      "channel": "Direct",
-      "sessions": 3,
-      "users": 3
-    },
-    {
-      "date": "2026-12-04",
-      "host": "realmeschedule.lovable.app",
+      "host": "artin1ife.pro.typeform.com",
       "channel": "Unassigned",
       "sessions": 3,
       "users": 3
     },
     {
-      "date": "2026-09-06",
+      "date": "2026-12-04",
       "host": "find-me.real-me.co.kr",
-      "channel": "Direct",
-      "sessions": 2,
-      "users": 2
+      "channel": "Organic Search",
+      "sessions": 3,
+      "users": 3
     },
     {
-      "date": "2026-09-06",
+      "date": "2026-12-04",
       "host": "impact-me.real-me.co.kr",
-      "channel": "Cross-network",
-      "sessions": 2,
-      "users": 2
+      "channel": "Paid Other",
+      "sessions": 3,
+      "users": 3
     },
     {
       "date": "2026-09-07",
@@ -11780,30 +11708,51 @@
     {
       "date": "2026-12-04",
       "host": "impact-me.real-me.co.kr",
+      "channel": "Referral",
+      "sessions": 2,
+      "users": 2
+    },
+    {
+      "date": "2026-12-05",
+      "host": "artin1ife.pro.typeform.com",
       "channel": "Paid Other",
       "sessions": 2,
       "users": 2
     },
     {
-      "date": "2026-09-06",
-      "host": "artin1ife.pro.typeform.com",
-      "channel": "Organic Search",
-      "sessions": 1,
-      "users": 1
-    },
-    {
-      "date": "2026-09-06",
+      "date": "2026-12-05",
       "host": "artin1ife.pro.typeform.com",
       "channel": "Unassigned",
-      "sessions": 1,
-      "users": 1
+      "sessions": 2,
+      "users": 2
     },
     {
-      "date": "2026-09-06",
+      "date": "2026-12-05",
       "host": "find-me.real-me.co.kr",
-      "channel": "Paid Search",
-      "sessions": 1,
-      "users": 1
+      "channel": "Direct",
+      "sessions": 2,
+      "users": 2
+    },
+    {
+      "date": "2026-12-05",
+      "host": "impact-me.real-me.co.kr",
+      "channel": "Direct",
+      "sessions": 2,
+      "users": 2
+    },
+    {
+      "date": "2026-12-05",
+      "host": "impact-me.real-me.co.kr",
+      "channel": "Paid Other",
+      "sessions": 2,
+      "users": 2
+    },
+    {
+      "date": "2026-12-05",
+      "host": "impact-me.real-me.co.kr",
+      "channel": "Unassigned",
+      "sessions": 2,
+      "users": 2
     },
     {
       "date": "2026-09-07",
@@ -15111,13 +15060,6 @@
     },
     {
       "date": "2026-12-04",
-      "host": "artin1ife.pro.typeform.com",
-      "channel": "Unassigned",
-      "sessions": 1,
-      "users": 1
-    },
-    {
-      "date": "2026-12-04",
       "host": "change-me.real-me.co.kr",
       "channel": "Direct",
       "sessions": 1,
@@ -15125,13 +15067,6 @@
     },
     {
       "date": "2026-12-04",
-      "host": "find-me.real-me.co.kr",
-      "channel": "Organic Search",
-      "sessions": 1,
-      "users": 1
-    },
-    {
-      "date": "2026-12-04",
       "host": "impact-me.real-me.co.kr",
       "channel": "Direct",
       "sessions": 1,
@@ -15139,50 +15074,20 @@
     },
     {
       "date": "2026-12-04",
-      "host": "impact-me.real-me.co.kr",
+      "host": "realmeschedule.lovable.app",
       "channel": "Referral",
       "sessions": 1,
       "users": 1
     },
     {
-      "date": "2026-12-04",
-      "host": "realmeschedule.lovable.app",
-      "channel": "Referral",
+      "date": "2026-12-05",
+      "host": "find-me.real-me.co.kr",
+      "channel": "Organic Search",
       "sessions": 1,
       "users": 1
     }
   ],
   "attributed_rows": [
-    {
-      "date": "2026-09-06",
-      "funnel": "change-me",
-      "kind": "organic",
-      "sessions": 3
-    },
-    {
-      "date": "2026-09-06",
-      "funnel": "discount-me",
-      "kind": "organic",
-      "sessions": 7
-    },
-    {
-      "date": "2026-09-06",
-      "funnel": "discount-me",
-      "kind": "paid",
-      "sessions": 329
-    },
-    {
-      "date": "2026-09-06",
-      "funnel": "story",
-      "kind": "organic",
-      "sessions": 30
-    },
-    {
-      "date": "2026-09-06",
-      "funnel": "story",
-      "kind": "paid",
-      "sessions": 1219
-    },
     {
       "date": "2026-09-07",
       "funnel": "change-me",
@@ -18373,19 +18278,37 @@
       "date": "2026-12-04",
       "funnel": "discount-me",
       "kind": "organic",
-      "sessions": 15
+      "sessions": 26
     },
     {
       "date": "2026-12-04",
       "funnel": "discount-me",
       "kind": "paid",
-      "sessions": 449
+      "sessions": 707
     },
     {
       "date": "2026-12-04",
       "funnel": "story",
       "kind": "organic",
-      "sessions": 11
+      "sessions": 17
+    },
+    {
+      "date": "2026-12-05",
+      "funnel": "discount-me",
+      "kind": "organic",
+      "sessions": 4
+    },
+    {
+      "date": "2026-12-05",
+      "funnel": "discount-me",
+      "kind": "paid",
+      "sessions": 118
+    },
+    {
+      "date": "2026-12-05",
+      "funnel": "story",
+      "kind": "organic",
+      "sessions": 3
     }
   ],
   "funnels": [
@@ -18408,11 +18331,6 @@
         }
       ],
       "funnel_rows": [
-        {
-          "date": "2026-09-06",
-          "event_name": "page_view",
-          "event_count": 1319
-        },
         {
           "date": "2026-09-07",
           "event_name": "page_view",
@@ -18704,6 +18622,11 @@
           "event_count": 21
         },
         {
+          "date": "2026-12-04",
+          "event_name": "page_view",
+          "event_count": 19
+        },
+        {
           "date": "2026-09-15",
           "event_name": "page_view",
           "event_count": 18
@@ -18814,11 +18737,6 @@
           "event_count": 12
         },
         {
-          "date": "2026-12-04",
-          "event_name": "page_view",
-          "event_count": 12
-        },
-        {
           "date": "2026-09-23",
           "event_name": "page_view",
           "event_count": 11
@@ -18886,6 +18804,11 @@
         {
           "date": "2026-11-20",
           "event_name": "begin_checkout",
+          "event_count": 3
+        },
+        {
+          "date": "2026-12-05",
+          "event_name": "page_view",
           "event_count": 3
         },
         {
@@ -19143,11 +19066,6 @@
           "date": "2026-12-01",
           "event_name": "page_view",
           "event_count": 4
-        },
-        {
-          "date": "2026-09-06",
-          "event_name": "page_view",
-          "event_count": 3
         },
         {
           "date": "2026-09-07",
@@ -19476,6 +19394,11 @@
           "event_count": 856
         },
         {
+          "date": "2026-12-04",
+          "event_name": "page_view",
+          "event_count": 835
+        },
+        {
           "date": "2026-10-18",
           "event_name": "page_view",
           "event_count": 832
@@ -19661,11 +19584,6 @@
           "event_count": 542
         },
         {
-          "date": "2026-12-04",
-          "event_name": "page_view",
-          "event_count": 538
-        },
-        {
           "date": "2026-10-14",
           "event_name": "page_view",
           "event_count": 531
@@ -19709,11 +19627,6 @@
           "date": "2026-10-10",
           "event_name": "page_view",
           "event_count": 448
-        },
-        {
-          "date": "2026-09-06",
-          "event_name": "page_view",
-          "event_count": 440
         },
         {
           "date": "2026-09-18",
@@ -19941,6 +19854,11 @@
           "event_count": 136
         },
         {
+          "date": "2026-12-05",
+          "event_name": "page_view",
+          "event_count": 135
+        },
+        {
           "date": "2026-11-08",
           "event_name": "cta_click",
           "event_count": 130
@@ -20076,6 +19994,11 @@
           "event_count": 91
         },
         {
+          "date": "2026-12-04",
+          "event_name": "cta_click",
+          "event_count": 90
+        },
+        {
           "date": "2026-11-23",
           "event_name": "cta_click",
           "event_count": 89
@@ -20206,11 +20129,6 @@
           "event_count": 61
         },
         {
-          "date": "2026-12-04",
-          "event_name": "cta_click",
-          "event_count": 61
-        },
-        {
           "date": "2026-11-24",
           "event_name": "cta_click",
           "event_count": 58
@@ -20264,11 +20182,6 @@
           "date": "2026-11-25",
           "event_name": "cta_click",
           "event_count": 51
-        },
-        {
-          "date": "2026-09-06",
-          "event_name": "cta_click",
-          "event_count": 50
         },
         {
           "date": "2026-11-28",
@@ -20339,6 +20252,11 @@
           "date": "2026-09-14",
           "event_name": "cta_click",
           "event_count": 27
+        },
+        {
+          "date": "2026-12-05",
+          "event_name": "cta_click",
+          "event_count": 15
         }
       ]
     }
@@ -20353,10 +20271,6 @@
       "stage2_label": "예약페이지 도달",
       "stage3_label": "결제 시작",
       "sessions_rows": [
-        {
-          "date": "2026-09-06",
-          "value": 60
-        },
         {
           "date": "2026-11-16",
           "value": 54
@@ -20502,6 +20416,10 @@
           "value": 16
         },
         {
+          "date": "2026-12-04",
+          "value": 15
+        },
+        {
           "date": "2026-10-31",
           "value": 15
         },
@@ -20592,10 +20510,6 @@
         {
           "date": "2026-10-26",
           "value": 12
-        },
-        {
-          "date": "2026-12-04",
-          "value": 9
         },
         {
           "date": "2026-09-10",
@@ -20704,6 +20618,10 @@
         {
           "date": "2026-09-11",
           "value": 7
+        },
+        {
+          "date": "2026-12-05",
+          "value": 2
         },
         {
           "date": "2026-09-12",
@@ -20828,10 +20746,6 @@
           "value": 15
         },
         {
-          "date": "2026-09-06",
-          "value": 14
-        },
-        {
           "date": "2026-10-27",
           "value": 14
         },
@@ -20948,6 +20862,10 @@
           "value": 7
         },
         {
+          "date": "2026-12-04",
+          "value": 7
+        },
+        {
           "date": "2026-09-22",
           "value": 6
         },
@@ -20989,10 +20907,6 @@
         },
         {
           "date": "2026-10-20",
-          "value": 5
-        },
-        {
-          "date": "2026-12-04",
           "value": 5
         },
         {
@@ -21053,6 +20967,10 @@
         },
         {
           "date": "2026-10-04",
+          "value": 2
+        },
+        {
+          "date": "2026-12-05",
           "value": 2
         },
         {
@@ -21216,10 +21134,6 @@
       ],
       "sessions_organic_rows": [
         {
-          "date": "2026-09-06",
-          "value": 9
-        },
-        {
           "date": "2026-09-07",
           "value": 22
         },
@@ -21573,14 +21487,14 @@
         },
         {
           "date": "2026-12-04",
-          "value": 4
+          "value": 9
+        },
+        {
+          "date": "2026-12-05",
+          "value": 3
         }
       ],
       "stage2_organic_rows": [
-        {
-          "date": "2026-09-06",
-          "value": 3
-        },
         {
           "date": "2026-09-07",
           "value": 8
@@ -21891,6 +21805,10 @@
         },
         {
           "date": "2026-12-04",
+          "value": 4
+        },
+        {
+          "date": "2026-12-05",
           "value": 2
         }
       ],
@@ -22038,11 +21956,6 @@
           "date": "2026-11-09",
           "channel": "Organic Search",
           "value": 12
-        },
-        {
-          "date": "2026-09-06",
-          "channel": "Paid Social",
-          "value": 11
         },
         {
           "date": "2026-10-18",
@@ -22468,11 +22381,6 @@
           "date": "2026-11-28",
           "channel": "Organic Social",
           "value": 4
-        },
-        {
-          "date": "2026-09-06",
-          "channel": "Unassigned",
-          "value": 3
         },
         {
           "date": "2026-09-09",
@@ -23052,6 +22960,16 @@
         {
           "date": "2026-12-03",
           "channel": "Referral",
+          "value": 2
+        },
+        {
+          "date": "2026-12-04",
+          "channel": "Direct",
+          "value": 2
+        },
+        {
+          "date": "2026-12-04",
+          "channel": "Organic Search",
           "value": 2
         },
         {
@@ -23690,12 +23608,12 @@
           "value": 1
         },
         {
-          "date": "2026-12-04",
+          "date": "2026-12-05",
           "channel": "Direct",
           "value": 1
         },
         {
-          "date": "2026-12-04",
+          "date": "2026-12-05",
           "channel": "Organic Search",
           "value": 1
         }
@@ -24214,10 +24132,6 @@
       "stage3_label": "예약 신청",
       "sessions_rows": [
         {
-          "date": "2026-09-06",
-          "value": 60
-        },
-        {
           "date": "2026-11-16",
           "value": 54
         },
@@ -24362,6 +24276,10 @@
           "value": 16
         },
         {
+          "date": "2026-12-04",
+          "value": 15
+        },
+        {
           "date": "2026-10-31",
           "value": 15
         },
@@ -24452,10 +24370,6 @@
         {
           "date": "2026-10-26",
           "value": 12
-        },
-        {
-          "date": "2026-12-04",
-          "value": 9
         },
         {
           "date": "2026-09-10",
@@ -24564,6 +24478,10 @@
         {
           "date": "2026-09-11",
           "value": 7
+        },
+        {
+          "date": "2026-12-05",
+          "value": 2
         },
         {
           "date": "2026-09-12",
@@ -24688,10 +24606,6 @@
           "value": 15
         },
         {
-          "date": "2026-09-06",
-          "value": 14
-        },
-        {
           "date": "2026-10-27",
           "value": 14
         },
@@ -24808,6 +24722,10 @@
           "value": 7
         },
         {
+          "date": "2026-12-04",
+          "value": 7
+        },
+        {
           "date": "2026-09-22",
           "value": 6
         },
@@ -24849,10 +24767,6 @@
         },
         {
           "date": "2026-10-20",
-          "value": 5
-        },
-        {
-          "date": "2026-12-04",
           "value": 5
         },
         {
@@ -24913,6 +24827,10 @@
         },
         {
           "date": "2026-10-04",
+          "value": 2
+        },
+        {
+          "date": "2026-12-05",
           "value": 2
         },
         {
@@ -25076,10 +24994,6 @@
       ],
       "sessions_organic_rows": [
         {
-          "date": "2026-09-06",
-          "value": 9
-        },
-        {
           "date": "2026-09-07",
           "value": 22
         },
@@ -25433,14 +25347,14 @@
         },
         {
           "date": "2026-12-04",
-          "value": 4
+          "value": 9
+        },
+        {
+          "date": "2026-12-05",
+          "value": 3
         }
       ],
       "stage2_organic_rows": [
-        {
-          "date": "2026-09-06",
-          "value": 3
-        },
         {
           "date": "2026-09-07",
           "value": 8
@@ -25751,6 +25665,10 @@
         },
         {
           "date": "2026-12-04",
+          "value": 4
+        },
+        {
+          "date": "2026-12-05",
           "value": 2
         }
       ],
@@ -25898,11 +25816,6 @@
           "date": "2026-11-09",
           "channel": "Organic Search",
           "value": 12
-        },
-        {
-          "date": "2026-09-06",
-          "channel": "Paid Social",
-          "value": 11
         },
         {
           "date": "2026-10-18",
@@ -26328,11 +26241,6 @@
           "date": "2026-11-28",
           "channel": "Organic Social",
           "value": 4
-        },
-        {
-          "date": "2026-09-06",
-          "channel": "Unassigned",
-          "value": 3
         },
         {
           "date": "2026-09-09",
@@ -26912,6 +26820,16 @@
         {
           "date": "2026-12-03",
           "channel": "Referral",
+          "value": 2
+        },
+        {
+          "date": "2026-12-04",
+          "channel": "Direct",
+          "value": 2
+        },
+        {
+          "date": "2026-12-04",
+          "channel": "Organic Search",
           "value": 2
         },
         {
@@ -27550,12 +27468,12 @@
           "value": 1
         },
         {
-          "date": "2026-12-04",
+          "date": "2026-12-05",
           "channel": "Direct",
           "value": 1
         },
         {
-          "date": "2026-12-04",
+          "date": "2026-12-05",
           "channel": "Organic Search",
           "value": 1
         }
@@ -27859,6 +27777,10 @@
           "value": 706
         },
         {
+          "date": "2026-12-04",
+          "value": 704
+        },
+        {
           "date": "2026-10-18",
           "value": 697
         },
@@ -28007,10 +27929,6 @@
           "value": 447
         },
         {
-          "date": "2026-12-04",
-          "value": 445
-        },
-        {
           "date": "2026-10-14",
           "value": 419
         },
@@ -28061,10 +27979,6 @@
         {
           "date": "2026-10-08",
           "value": 335
-        },
-        {
-          "date": "2026-09-06",
-          "value": 331
         },
         {
           "date": "2026-10-21",
@@ -28185,6 +28099,10 @@
         {
           "date": "2026-09-29",
           "value": 168
+        },
+        {
+          "date": "2026-12-05",
+          "value": 119
         }
       ],
       "stage2_rows": [
@@ -28337,6 +28255,10 @@
           "value": 91
         },
         {
+          "date": "2026-12-04",
+          "value": 90
+        },
+        {
           "date": "2026-11-23",
           "value": 89
         },
@@ -28441,10 +28363,6 @@
           "value": 61
         },
         {
-          "date": "2026-12-04",
-          "value": 61
-        },
-        {
           "date": "2026-11-24",
           "value": 58
         },
@@ -28487,10 +28405,6 @@
         {
           "date": "2026-11-25",
           "value": 51
-        },
-        {
-          "date": "2026-09-06",
-          "value": 50
         },
         {
           "date": "2026-11-28",
@@ -28547,6 +28461,10 @@
         {
           "date": "2026-09-14",
           "value": 27
+        },
+        {
+          "date": "2026-12-05",
+          "value": 15
         }
       ],
       "stage3_rows": [
@@ -28611,6 +28529,10 @@
           "value": 29
         },
         {
+          "date": "2026-12-04",
+          "value": 29
+        },
+        {
           "date": "2026-11-01",
           "value": 28
         },
@@ -28640,10 +28562,6 @@
         },
         {
           "date": "2026-11-17",
-          "value": 25
-        },
-        {
-          "date": "2026-12-04",
           "value": 25
         },
         {
@@ -28907,15 +28825,11 @@
           "value": 2
         },
         {
-          "date": "2026-09-06",
-          "value": 1
+          "date": "2026-12-05",
+          "value": 2
         }
       ],
       "sessions_organic_rows": [
-        {
-          "date": "2026-09-06",
-          "value": 7
-        },
         {
           "date": "2026-09-07",
           "value": 6
@@ -29270,7 +29184,11 @@
         },
         {
           "date": "2026-12-04",
-          "value": 14
+          "value": 24
+        },
+        {
+          "date": "2026-12-05",
+          "value": 4
         }
       ],
       "stage2_organic_rows": [
@@ -29670,7 +29588,7 @@
         },
         {
           "date": "2026-12-04",
-          "value": 8
+          "value": 9
         }
       ],
       "stage2_by_channel_rows": [
@@ -29875,6 +29793,11 @@
           "value": 86
         },
         {
+          "date": "2026-12-04",
+          "channel": "Paid Social",
+          "value": 86
+        },
+        {
           "date": "2026-12-02",
           "channel": "Paid Social",
           "value": 85
@@ -29995,11 +29918,6 @@
           "value": 57
         },
         {
-          "date": "2026-12-04",
-          "channel": "Paid Social",
-          "value": 57
-        },
-        {
           "date": "2026-09-24",
           "channel": "Paid Social",
           "value": 56
@@ -30080,11 +29998,6 @@
           "value": 46
         },
         {
-          "date": "2026-09-06",
-          "channel": "Paid Social",
-          "value": 43
-        },
-        {
           "date": "2026-10-01",
           "channel": "Paid Social",
           "value": 42
@@ -30125,9 +30038,9 @@
           "value": 24
         },
         {
-          "date": "2026-09-06",
-          "channel": "Paid Search",
-          "value": 7
+          "date": "2026-12-05",
+          "channel": "Paid Social",
+          "value": 15
         },
         {
           "date": "2026-09-07",
@@ -30642,6 +30555,11 @@
           "value": 11
         },
         {
+          "date": "2026-12-04",
+          "channel": "Paid Social",
+          "value": 11
+        },
+        {
           "date": "2026-10-09",
           "channel": "Paid Social",
           "value": 10
@@ -30804,11 +30722,6 @@
         {
           "date": "2026-12-03",
           "channel": "Organic Social",
-          "value": 8
-        },
-        {
-          "date": "2026-12-04",
-          "channel": "Paid Social",
           "value": 8
         },
         {
@@ -31702,9 +31615,14 @@
           "value": 2
         },
         {
-          "date": "2026-09-06",
-          "channel": "Paid Search",
-          "value": 1
+          "date": "2026-12-04",
+          "channel": "Referral",
+          "value": 2
+        },
+        {
+          "date": "2026-12-05",
+          "channel": "Paid Social",
+          "value": 2
         },
         {
           "date": "2026-09-09",
@@ -32195,11 +32113,6 @@
           "date": "2026-12-04",
           "channel": "Direct",
           "value": 1
-        },
-        {
-          "date": "2026-12-04",
-          "channel": "Referral",
-          "value": 1
         }
       ],
       "outbound_label": "",
@@ -32267,10 +32180,6 @@
         {
           "date": "2026-12-01",
           "value": 4
-        },
-        {
-          "date": "2026-09-06",
-          "value": 3
         },
         {
           "date": "2026-09-07",
@@ -32508,10 +32417,6 @@
       "stage2_rows": [],
       "stage3_rows": [],
       "sessions_organic_rows": [
-        {
-          "date": "2026-09-06",
-          "value": 3
-        },
         {
           "date": "2026-09-07",
           "value": 3
