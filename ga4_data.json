@@ -4316,6 +4316,14 @@
       "landing_page": "https://find-me.real-me.co.kr/realme-booking-A.html",
       "sessions": 1,
       "users": 1
+    },
+    {
+      "date": "2026-12-15",
+      "host": "impact-me.real-me.co.kr",
+      "path": "/",
+      "landing_page": "https://impact-me.real-me.co.kr/",
+      "sessions": 1,
+      "users": 1
     }
   ],
   "channel_rows": [
@@ -5184,8 +5192,8 @@
       "date": "2026-12-15",
       "host": "impact-me.real-me.co.kr",
       "channel": "Paid Social",
-      "sessions": 59,
-      "users": 58
+      "sessions": 60,
+      "users": 59
     },
     {
       "date": "2026-11-10",
@@ -14857,7 +14865,21 @@
     {
       "date": "2026-12-15",
       "host": "artin1ife.pro.typeform.com",
+      "channel": "Organic Social",
+      "sessions": 1,
+      "users": 1
+    },
+    {
+      "date": "2026-12-15",
+      "host": "artin1ife.pro.typeform.com",
       "channel": "Paid Other",
+      "sessions": 1,
+      "users": 1
+    },
+    {
+      "date": "2026-12-15",
+      "host": "impact-me.real-me.co.kr",
+      "channel": "Direct",
       "sessions": 1,
       "users": 1
     }
@@ -18041,13 +18063,13 @@
       "date": "2026-12-15",
       "funnel": "discount-me",
       "kind": "organic",
-      "sessions": 2
+      "sessions": 3
     },
     {
       "date": "2026-12-15",
       "funnel": "discount-me",
       "kind": "paid",
-      "sessions": 59
+      "sessions": 60
     }
   ],
   "funnels": [
@@ -19838,6 +19860,11 @@
           "event_count": 76
         },
         {
+          "date": "2026-12-15",
+          "event_name": "page_view",
+          "event_count": 75
+        },
+        {
           "date": "2026-09-26",
           "event_name": "cta_click",
           "event_count": 73
@@ -19845,11 +19872,6 @@
         {
           "date": "2026-12-06",
           "event_name": "cta_click",
-          "event_count": 73
-        },
-        {
-          "date": "2026-12-15",
-          "event_name": "page_view",
           "event_count": 73
         },
         {
@@ -28023,6 +28045,10 @@
         {
           "date": "2026-12-13",
           "value": 3
+        },
+        {
+          "date": "2026-12-15",
+          "value": 1
         }
       ],
       "stage2_rows": [
@@ -29108,7 +29134,7 @@
         },
         {
           "date": "2026-12-15",
-          "value": 2
+          "value": 3
         }
       ],
       "stage2_organic_rows": [
