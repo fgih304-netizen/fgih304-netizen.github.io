@@ -441,7 +441,7 @@
     {
       "date": "2026-12-21",
       "path": "/",
-      "value": 19
+      "value": 21
     },
     {
       "date": "2026-12-15",
@@ -1143,8 +1143,8 @@
       "host": "impact-me.real-me.co.kr",
       "path": "/",
       "landing_page": "https://impact-me.real-me.co.kr/",
-      "sessions": 111,
-      "users": 111
+      "sessions": 121,
+      "users": 121
     },
     {
       "date": "2026-12-15",
@@ -4894,8 +4894,8 @@
       "date": "2026-12-21",
       "host": "impact-me.real-me.co.kr",
       "channel": "Paid Social",
-      "sessions": 137,
-      "users": 135
+      "sessions": 147,
+      "users": 145
     },
     {
       "date": "2026-11-01",
@@ -6543,6 +6543,13 @@
       "users": 15
     },
     {
+      "date": "2026-12-21",
+      "host": "artin1ife.pro.typeform.com",
+      "channel": "Paid Social",
+      "sessions": 15,
+      "users": 15
+    },
+    {
       "date": "2026-10-21",
       "host": "artin1ife.pro.typeform.com",
       "channel": "Paid Other",
@@ -6618,13 +6625,6 @@
       "channel": "Paid Other",
       "sessions": 13,
       "users": 12
-    },
-    {
-      "date": "2026-12-21",
-      "host": "artin1ife.pro.typeform.com",
-      "channel": "Paid Social",
-      "sessions": 13,
-      "users": 13
     },
     {
       "date": "2026-10-14",
@@ -18063,7 +18063,7 @@
       "date": "2026-12-21",
       "funnel": "discount-me",
       "kind": "paid",
-      "sessions": 140
+      "sessions": 150
     },
     {
       "date": "2026-12-21",
@@ -19585,6 +19585,11 @@
           "event_count": 178
         },
         {
+          "date": "2026-12-21",
+          "event_name": "page_view",
+          "event_count": 165
+        },
+        {
           "date": "2026-10-26",
           "event_name": "cta_click",
           "event_count": 160
@@ -19592,11 +19597,6 @@
         {
           "date": "2026-10-30",
           "event_name": "cta_click",
-          "event_count": 155
-        },
-        {
-          "date": "2026-12-21",
-          "event_name": "page_view",
           "event_count": 155
         },
         {
@@ -20022,7 +20022,7 @@
         {
           "date": "2026-12-21",
           "event_name": "cta_click",
-          "event_count": 24
+          "event_count": 26
         }
       ]
     }
@@ -28331,7 +28331,7 @@
         },
         {
           "date": "2026-12-21",
-          "value": 111
+          "value": 121
         },
         {
           "date": "2026-12-15",
@@ -28713,7 +28713,7 @@
         },
         {
           "date": "2026-12-21",
-          "value": 24
+          "value": 26
         }
       ],
       "stage3_rows": [
@@ -30285,7 +30285,7 @@
         {
           "date": "2026-12-21",
           "channel": "Paid Social",
-          "value": 23
+          "value": 25
         },
         {
           "date": "2026-12-20",
